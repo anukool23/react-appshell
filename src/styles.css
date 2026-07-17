@@ -1,0 +1,136 @@
+/*
+ * react-appshell styles.
+ *
+ * All visual values are CSS custom properties declared on `.appshell` (set by
+ * ThemeProvider). Override any of them per-page or globally without touching
+ * the component markup, and without Tailwind or any CSS framework.
+ */
+
+.appshell {
+  /* Theme tokens — override via ThemeProvider `theme` prop or your own CSS. */
+  --appshell-primary: #4f46e5;
+  --appshell-fg: #111827;
+  --appshell-muted: #6b7280;
+  --appshell-bg: #ffffff;
+  --appshell-border: #e5e7eb;
+  --appshell-max-width: 72rem;
+  --appshell-font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  color: var(--appshell-fg);
+  font-family: var(--appshell-font);
+}
+
+@media (prefers-color-scheme: dark) {
+  .appshell {
+    --appshell-fg: #f3f4f6;
+    --appshell-muted: #9ca3af;
+    --appshell-bg: #0b0f19;
+    --appshell-border: #1f2937;
+  }
+}
+
+/* ── Header ─────────────────────────────────────────────────────────────── */
+.appshell-header {
+  background: var(--appshell-bg);
+  border-bottom: 1px solid var(--appshell-border);
+}
+
+.appshell-header__inner {
+  max-width: var(--appshell-max-width);
+  margin: 0 auto;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.appshell-brand {
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--appshell-fg);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.appshell-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.appshell-nav__link {
+  color: var(--appshell-muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.15s ease;
+}
+
+.appshell-nav__link:hover {
+  color: var(--appshell-primary);
+}
+
+.appshell-header__actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* ── Footer ─────────────────────────────────────────────────────────────── */
+.appshell-footer {
+  background: var(--appshell-bg);
+  border-top: 1px solid var(--appshell-border);
+}
+
+.appshell-footer__inner {
+  max-width: var(--appshell-max-width);
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 2rem;
+}
+
+.appshell-footer__heading {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--appshell-muted);
+  margin: 0 0 0.75rem;
+}
+
+.appshell-footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.appshell-footer__link {
+  color: var(--appshell-fg);
+  text-decoration: none;
+  font-size: 0.925rem;
+  transition: color 0.15s ease;
+}
+
+.appshell-footer__link:hover {
+  color: var(--appshell-primary);
+}
+
+.appshell-footer__bottom {
+  max-width: var(--appshell-max-width);
+  margin: 0 auto;
+  padding: 1.25rem;
+  border-top: 1px solid var(--appshell-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  color: var(--appshell-muted);
+  font-size: 0.875rem;
+}
