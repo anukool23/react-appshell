@@ -122,5 +122,5 @@ jobs:
           echo "" >> "$GITHUB_STEP_SUMMARY"
           echo "- channel: **${{ github.event.inputs.release_type }}**" >> "$GITHUB_STEP_SUMMARY"
           echo "- from branch: \`${{ github.event.inputs.branch }}\`" >> "$GITHUB_STEP_SUMMARY"
-          echo "- npm: https://www.npmjs.com/package/react-appshell/v/${{ steps.bump.outputs.version }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- npm: https://www.npmjs.com/package/react-superhub/v/${{ steps.bump.outputs.version }}" >> "$GITHUB_STEP_SUMMARY"
           echo "- tag & branch pushed: \`${{ steps.bump.outputs.version }}\`" >> "$GITHUB_STEP_SUMMARY"

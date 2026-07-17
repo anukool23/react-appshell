@@ -10,7 +10,7 @@ export default defineConfig({
   minify: true,
   external: ["react", "react-dom"],
   // Emit a plain styles.css alongside the JS bundles so consumers can
-  // `import "react-appshell/styles.css"`.
+  // `import "react-superhub/styles.css"`.
   onSuccess: async () => {
     const { copyFile } = await import("node:fs/promises");
     await copyFile("src/styles.css", "dist/styles.css");

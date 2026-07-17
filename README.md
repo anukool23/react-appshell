@@ -1,16 +1,16 @@
-# react-appshell
+# react-superhub
 
 Brand-agnostic, configurable **app-shell primitives** for React — a `Header`, a `Footer`, and a CSS-variable `ThemeProvider`. No Tailwind, no CSS-in-JS runtime, no baked-in branding. Bring your own router's link.
 
-📖 **[Documentation → forge.anukool.me/react-appshell](https://forge.anukool.me/react-appshell)**
+📖 **[Documentation → forge.anukool.me/react-superhub](https://forge.anukool.me/react-superhub)**
 
 ```bash
-npm install react-appshell
+npm install react-superhub
 ```
 
 ```tsx
-import { ThemeProvider, Header, Footer } from "react-appshell";
-import "react-appshell/styles.css";
+import { ThemeProvider, Header, Footer } from "react-superhub";
+import "react-superhub/styles.css";
 
 export default function Layout({ children }) {
   return (

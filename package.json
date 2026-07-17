@@ -1,5 +1,5 @@
 {
-  "name": "react-appshell",
+  "name": "react-superhub",
   "version": "0.1.0",
   "description": "Brand-agnostic, configurable React app-shell primitives — Header, Footer, and a CSS-variable ThemeProvider. Framework-neutral links (bring your own <Link>), theming without Tailwind or any CSS framework.",
   "author": "Anukool Patel",
@@ -67,10 +67,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/anukool23/react-appshell.git"
+    "url": "git+https://github.com/anukool23/react-superhub.git"
   },
-  "homepage": "https://forge.anukool.me/react-appshell",
+  "homepage": "https://forge.anukool.me/react-superhub",
   "bugs": {
-    "url": "https://github.com/anukool23/react-appshell/issues"
+    "url": "https://github.com/anukool23/react-superhub/issues"
   }
 }
