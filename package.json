@@ -1,6 +1,6 @@
 {
   "name": "react-superhub",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Brand-agnostic, configurable React app-shell primitives — Header, Footer, and a CSS-variable ThemeProvider. Framework-neutral links (bring your own <Link>), theming without Tailwind or any CSS framework.",
   "author": "Anukool Patel",
   "license": "MIT",
